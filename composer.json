@@ -18,7 +18,7 @@
         "sokil/php-isocodes-db-i18n": "^4.0",
         "symfony/translation": "^7.4 || ^8.0",
         "friendsofphp/php-cs-fixer": "*",
-        "rector/rector": "*",
+        "rector/rector": "^2.9.4",
         "pestphp/pest": "^5"
     },
     "autoload": {
