@@ -7,7 +7,8 @@
         "lo": "ອາບາຍ",
         "ro": "Provincia Abay",
         "ta": "அபே ஒப்லிசி",
-        "uk": "Абайська область"
+        "uk": "Абайська область",
+        "uz": "Abay viloyati"
     },
     "11": {
         "en": "Aqmola oblysy",
@@ -16,7 +17,8 @@
         "lo": "ອັກໂມລາ",
         "ro": "Provincia Akmola",
         "ta": "அக்மோலா ஒப்லிசி",
-        "uk": "Акмолинська область"
+        "uk": "Акмолинська область",
+        "uz": "Oqmöla viloyati"
     },
     "15": {
         "en": "Aqtöbe oblysy",
@@ -26,7 +28,8 @@
         "lo": "ອັກໂຕເບ",
         "ro": "Provincia Aktobe",
         "ta": "அக்டோப் ஒப்லாச்ட்",
-        "uk": "Актюбинська область"
+        "uk": "Актюбинська область",
+        "uz": "Oqtöba viloyati"
     },
     "19": {
         "en": "Almaty oblysy",
@@ -36,7 +39,8 @@
         "lo": "ອັນມາຕີ",
         "ro": "Provincia Almatî",
         "ta": "அல்மாட்டி ஒப்லிசி",
-        "uk": "Алматинська область"
+        "uk": "Алматинська область",
+        "uz": "Almati viloyati"
     },
     "23": {
         "en": "Atyraū oblysy",
@@ -46,7 +50,8 @@
         "lo": "ອາຕີຣາວ",
         "ro": "Provincia Atyraú",
         "ta": "அதிராவு ஒப்லைசி",
-        "uk": "Атирауська область"
+        "uk": "Атирауська область",
+        "uz": "Atirov viloyati"
     },
     "27": {
         "en": "Batys Qazaqstan oblysy",
@@ -63,7 +68,8 @@
         "ro": "Provincia Kazahstanul de Vest",
         "ru": "Западно-Казахстанская область",
         "ta": "பாடிச் கசாக்ச்தான் ஒப்லிசி",
-        "uk": "Західно-Казахстанська область"
+        "uk": "Західно-Казахстанська область",
+        "uz": "Ğarbiy Qozoğiston viloyati"
     },
     "31": {
         "en": "Zhambyl oblysy",
@@ -88,6 +94,7 @@
         "ta": "சாம்பில் ஒப்லிசி",
         "th": "จัมบิล, จังหวัด",
         "uk": "Жамбилська область",
+        "uz": "Jambul viloyati",
         "vi": "Miền Zhambyl"
     },
     "33": {
@@ -102,7 +109,8 @@
         "pl": "obwód żetyski",
         "ro": "Provincia Jetisu",
         "ta": "சேடிசு ஒப்லைசி",
-        "uk": "Жетисуська область"
+        "uk": "Жетисуська область",
+        "uz": "Yettisuv viloyati"
     },
     "35": {
         "en": "Qaraghandy oblysy",
@@ -112,7 +120,8 @@
         "lo": "ຄາຣາກັນດີ",
         "ro": "Provincia Qaraǵandy",
         "ta": "கரகண்டா ஒப்லிசி",
-        "uk": "Карагандинська область"
+        "uk": "Карагандинська область",
+        "uz": "Qarağandi viloyati"
     },
     "39": {
         "en": "Qostanay oblysy",
@@ -122,7 +131,8 @@
         "lo": "ຄອສຕາໄນ",
         "ro": "Provincia Kostanai",
         "ta": "கோஸ்டனாய் ஒப்லிசி",
-        "uk": "Костанайська область"
+        "uk": "Костанайська область",
+        "uz": "Qöstanay viloyati"
     },
     "43": {
         "en": "Qyzylorda oblysy",
@@ -131,7 +141,8 @@
         "lo": "ຄີຊີລໍດາ",
         "ro": "Provincia Qyzylorda",
         "ta": "கிசிலோர்டா ஒப்லிசி",
-        "uk": "Кизилординська область"
+        "uk": "Кизилординська область",
+        "uz": "Qizilörda viloyati"
     },
     "47": {
         "en": "Mangghystaū oblysy",
@@ -156,6 +167,7 @@
         "ta": "மங்கிச்டா ஒப்லிசி",
         "tr": "Mangghystau oblysy",
         "uk": "Мангістаурська область",
+        "uz": "Manğistau viloyati",
         "vi": "Miền Mangghystaū"
     },
     "55": {
@@ -183,28 +195,33 @@
         "sv": "Pavlodar",
         "ta": "பாவ்லோடர் ஒப்லிசி",
         "uk": "Павлодарська область",
+        "uz": "Pavlodar viloyati",
         "vi": "Miền Pavlodar",
         "zh_CN": "巴甫洛达尔"
     },
     "59": {
         "en": "Soltüstik Qazaqstan oblysy",
+        "eo": "Regiono Nord-Kazaĥio",
         "es": "Provincia Kazajistán Septentrional",
         "ga": "Réigiún Thuaisceart na Casacstáine",
         "km": "កាសាក់ស្ថានខាងជើង",
         "lo": "ໂຊຕຸສຕິກ ຄາຊັກສະຖານ",
         "ro": "Provincia Kazahstanul de Nord",
         "ta": "சோல்டசுடிக் கசாக்ச்தான் ஒப்லிசி",
-        "uk": "Північно-Казахстанська область"
+        "uk": "Північно-Казахстанська область",
+        "uz": "Şimoliy Qozoğiston viloyati"
     },
     "61": {
         "en": "Türkistan oblysy",
+        "eo": "Provinco Turkestano",
         "es": "Provincia de Turkestán",
         "ga": "Réigiún na dTurceastáin",
         "km": "ទួរគីស្ថាន",
         "lo": "ເຕີກິສຖານ",
         "ro": "Provincia Turkistan",
         "ta": "துர்கெஸ்தான் பகுதி",
-        "uk": "Туркестанська область"
+        "uk": "Туркестанська область",
+        "uz": "Turkiston viloyati"
     },
     "62": {
         "en": "Ulytaū oblysy",
@@ -214,7 +231,8 @@
         "lo": "ອູລີທາວ",
         "ro": "Provincia de Ulytau",
         "ta": "உலிடாவ் ஒப்லிசி",
-        "uk": "Улитауська область"
+        "uk": "Улитауська область",
+        "uz": "Ulitov viloyati"
     },
     "63": {
         "en": "Shyghys Qazaqstan oblysy",
@@ -238,6 +256,7 @@
         "sv": "Östkazakstan",
         "ta": "சைக்கிச் காசாக்ச்டன் ஒப்லிசி",
         "uk": "Східно-Казахстанська область",
+        "uz": "Şarqiy Qozoğiston viloyati",
         "vi": "Miền Shyghys Qazaqstan"
     }
 }

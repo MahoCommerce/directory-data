@@ -2,6 +2,7 @@
     "11": {
         "en": "Seoul-teukbyeolsi",
         "ba": "Сеул",
+        "el": "Σεούλ",
         "eo": "Seulo",
         "es": "Seúl",
         "hi": "सियोल-तेउकब्योलसी",
@@ -19,7 +20,8 @@
     "26": {
         "en": "Busan-gwangyeoksi",
         "ba": "Пусан",
-        "eo": "Pusano",
+        "el": "Μπουσάν",
+        "eo": "Busano",
         "es": "Busan",
         "hi": "बुसान-ग्वांगयेओकसी",
         "hu": "Busan különleges város",
@@ -35,7 +37,8 @@
     "27": {
         "en": "Daegu-gwangyeoksi",
         "ba": "Тэгу",
-        "eo": "Teguo",
+        "el": "Νταεγκού",
+        "eo": "Deguo",
         "es": "Daegu",
         "hi": "डेगू-ग्वांगयेओकसी",
         "hu": "Tegu különleges város",
@@ -51,6 +54,7 @@
     "28": {
         "en": "Incheon-gwangyeoksi",
         "ba": "Инчхон",
+        "el": "Ίντσον",
         "eo": "Inĉono",
         "es": "Incheon",
         "hi": "इंचियोन-ग्वांगयेओकसी",
@@ -66,6 +70,7 @@
     "29": {
         "en": "Gwangju-gwangyeoksi",
         "ba": "Кванджу",
+        "el": "Γκουάνγκτζου",
         "es": "Gwangju",
         "hi": "ग्वांगजू-ग्वांगयेओकसी",
         "hu": "Gwangju különleges városi önkormányzat",
@@ -81,6 +86,8 @@
     "30": {
         "en": "Daejeon-gwangyeoksi",
         "ba": "Тэджон",
+        "el": "Ντέτζον",
+        "eo": "Deĝono",
         "es": "Daejeon",
         "hi": "डेजॉन-ग्वांगयेओकसी",
         "hu": "Taejeon különleges város",
@@ -96,6 +103,7 @@
     "31": {
         "en": "Ulsan-gwangyeoksi",
         "ba": "Ульсан",
+        "el": "Ούλσαν",
         "es": "Ulsan",
         "hi": "उल्सान-ग्वांगयेओकसी",
         "hu": "Ulszan különleges városi önkormányzat",
@@ -127,6 +135,7 @@
     "42": {
         "en": "Gangwon-teukbyeoljachido",
         "ba": "Канвон-тхыкбёльчхачхидо",
+        "eo": "Speciala Aŭtonoma Provinco Gangwon",
         "es": "Gangwon",
         "hi": "गैंगवोन-तेउकब्योलजाचिदो",
         "hu": "Gangwon különleges önkormányzati tartomány",
@@ -237,6 +246,7 @@
     "49": {
         "en": "Jeju-teukbyeoljachido",
         "ba": "Чеджу-тхыкбёльчхачхидо",
+        "eo": "Speciala Aŭtonoma Provinco Jeju",
         "es": "Provincia de Jeju",
         "hi": "जेजु-टुकबयोलजचिद्दों",
         "hu": "Csedzsu Különleges Önkormányzati Tartomány",

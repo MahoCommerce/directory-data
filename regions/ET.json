@@ -3,6 +3,7 @@
         "en": "Afar",
         "ba": "Афар",
         "bg": "Афар",
+        "el": "Αφάρ",
         "eo": "Afaro",
         "hi": "अफ़ार",
         "ka": "აფარი",
@@ -15,6 +16,7 @@
     "AM": {
         "en": "Amara",
         "ba": "Амхара",
+        "el": "Αμάρα",
         "ga": "Searbh",
         "hi": "अमारा",
         "km": "អាម៉ារ៉ា",
@@ -29,6 +31,7 @@
     "BE": {
         "en": "Benshangul-Gumaz",
         "ba": "Бенишангул-Гумуз",
+        "el": "Μπενισανγκούλ-Γκουμούζ",
         "es": "Benishangul-Gumaz",
         "hi": "बेनिशांगुल-गुमुज़",
         "hu": "Bensangul-Gumuz",
@@ -44,6 +47,8 @@
     "GA": {
         "en": "Gambela Peoples",
         "ba": "Гамбела",
+        "el": "Φυλές Γκαμπέλα",
+        "eo": "Gentoj Gambela",
         "es": "Gente Gambela",
         "ga": "Pobail Gambela",
         "hi": "गम्बेला पीपल्स",
@@ -59,6 +64,8 @@
     "HA": {
         "en": "Harari People",
         "ba": "Харари",
+        "el": "Φυλή Χαράρι",
+        "eo": "Gento Harari",
         "es": "Gente Harari",
         "ga": "Daoine Harari",
         "hi": "हरारी लोग",
@@ -74,6 +81,7 @@
     "OR": {
         "en": "Oromia",
         "ba": "Оромия",
+        "el": "Ορόμια",
         "hi": "ओरोमिया",
         "km": "អូរ៉ូមីយ៉ា",
         "lo": "ໂອໂຣເມຍ",
@@ -84,6 +92,7 @@
     "SI": {
         "en": "Sidama",
         "ba": "Сидама",
+        "el": "Σιντάμα",
         "hi": "सिदामा",
         "ka": "სიდამა",
         "km": "ស៊ីដាម៉ា",
@@ -95,6 +104,7 @@
         "en": "Southern Nations, Nationalities and Peoples",
         "ba": "Көньяҡ милләттәр, халыҡтар һәм халыҡтар төбәге",
         "de": "Southern Nations, Nationalities und Peoples",
+        "el": "Νότιοι Εθνικοί Λαοί και Εθνότητες",
         "eo": "Sudaj Nacioj, Gentoj kaj Popoloj",
         "es": "Naciones, nacionalidades y pueblos del Sur",
         "ga": "Náisiúin an Deiscirt, Náisiúntachtaí agus Pobail",
@@ -111,6 +121,7 @@
     "SO": {
         "en": "Somali",
         "ba": "Сомали",
+        "el": "Σομαλία",
         "es": "Somalí",
         "ga": "An tSomáil",
         "hi": "सोमाली",
@@ -124,6 +135,7 @@
     "SW": {
         "en": "Southwest Ethiopia Peoples",
         "ba": "Көньяҡ-Көнбайыш Эфиопия халыҡтары",
+        "el": "Λαοί της Νοτιοδυτικής Αιθιοπίας",
         "eo": "Sudokcidentaj etiopaj popoloj",
         "es": "Pueblos del suroeste de Etiopía",
         "ga": "Pobail Iardheisceart na hAetóipe",
@@ -140,6 +152,7 @@
     "TI": {
         "en": "Tigrai",
         "ba": "Тыграй",
+        "el": "Τιγκράι",
         "ga": "Tíogair",
         "hi": "तिगराई",
         "hu": "Tigré",

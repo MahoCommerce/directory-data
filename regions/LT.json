@@ -14,6 +14,7 @@
     "02": {
         "en": "Alytaus miestas",
         "ba": "Алитус ҡалаһы",
+        "eo": "Urbo Alytus",
         "ga": "Cathair Alytus",
         "hi": "एलीटौस मिएस्टास",
         "hu": "Alytus város",
@@ -116,6 +117,7 @@
     "15": {
         "en": "Kauno miestas",
         "ba": "Каунас ҡалаһы",
+        "eo": "Urbo Kaunas",
         "es": "Ciudad Municipio de Kaunas",
         "ga": "Cathair Kaunas",
         "hi": "कउनो मैस्टास",
@@ -164,6 +166,7 @@
     "20": {
         "en": "Klaipėdos miestas",
         "ba": "Клайпеда ҡалаһы",
+        "eo": "Urbo Klaipėda",
         "es": "Klaipėda, condado",
         "ga": "Cathair Klaipeda",
         "hi": "क्लेपेडोस मिएस्टास",
@@ -271,6 +274,7 @@
     "31": {
         "en": "Palangos miestas",
         "ba": "Паланга ҡалаһы",
+        "eo": "Urbo Palanga",
         "es": "Palangos",
         "ga": "Cathair Palanga",
         "hi": "पलांगोस मिएस्टास",
@@ -285,6 +289,7 @@
     "32": {
         "en": "Panevėžio miestas",
         "ba": "Паневежис ҡалаһы",
+        "eo": "Urbo Panevėžys",
         "es": "Panevėžio",
         "ga": "Cathair Panevėžys",
         "hi": "पनेवेज़ियो मिएस्टास",
@@ -411,6 +416,7 @@
     "43": {
         "en": "Šiaulių miestas",
         "ba": "Шяуляй ҡалаһы",
+        "eo": "Urbo Šiauliai",
         "es": "Šiaulių, municipio",
         "ga": "Cathair Šiauliai",
         "hi": "सिआउलीस मिएस्टास",
@@ -585,6 +591,7 @@
     "57": {
         "en": "Vilniaus miestas",
         "ba": "Вильнюс ҡалаһы",
+        "eo": "Urbo Vilno",
         "es": "Vilna",
         "ga": "Cathair Vilnias",
         "hi": "विनियस मिएस्टास",

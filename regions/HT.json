@@ -18,7 +18,7 @@
         "ba": "Үҙәк",
         "be": "Цэнтральная",
         "bg": "Център",
-        "el": "Κέντρο",
+        "el": "Σαντρ",
         "eo": "Centro",
         "es": "Centro",
         "et": "Keskpiirkond",
@@ -56,6 +56,7 @@
         "en": "Nord",
         "ba": "Төньяҡ",
         "be": "Паўночная",
+        "el": "Νορ",
         "eo": "Nordo",
         "es": "Norte",
         "et": "Põhjapiirkond",
@@ -131,6 +132,7 @@
     "OU": {
         "en": "Ouest",
         "ba": "Көнбайыш",
+        "eo": "Okcidento",
         "es": "Oeste",
         "ga": "An tIarthar",
         "hi": "ऑएस्ट",
@@ -157,6 +159,7 @@
     "SE": {
         "en": "Sud-Est",
         "ba": "Көньяҡ-Көнсығыш",
+        "eo": "Sud-Oriento",
         "es": "Sudeste",
         "ga": "Oirdheisceart",
         "hi": "सूड-स्था",

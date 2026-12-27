@@ -4,6 +4,7 @@
         "ba": "Амазонас",
         "be": "Амазонас",
         "ca": "Amazones",
+        "el": "Αμαζόνας",
         "eo": "Amazonio",
         "fr": "Amazone",
         "ga": "Amazon",
@@ -117,6 +118,7 @@
     "CUS": {
         "en": "Cusco",
         "ba": "Куско",
+        "el": "Κούσκο",
         "es": "Cuzco",
         "hi": "कस्को",
         "ka": "კუსკო",
@@ -334,6 +336,7 @@
     },
     "SAM": {
         "en": "San Martín",
+        "eo": "Sankt-Marteno",
         "km": "សាន់ ម៉ាទីន",
         "lo": "ຊານ ມາຕິນ",
         "ro": "San Martin",

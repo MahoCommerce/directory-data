@@ -237,6 +237,7 @@
         "en": "Kalimantan Barat",
         "ba": "Көнбайыш Калимантан",
         "be": "Заходні Калімантан",
+        "eo": "Okcidenta Kalimantan",
         "es": "Kalimantan Occidental",
         "fr": "Kalimantan-Ouest",
         "ga": "Kalimantan Thiar",
@@ -261,6 +262,7 @@
         "en": "Kalimantan Timur",
         "ba": "Көнсығыш Калимантан",
         "be": "Усходні Калімантан",
+        "eo": "Orienta Kalimantan",
         "es": "Kalimantan Oriental",
         "fr": "Kalimantan-Est",
         "ga": "Kalimantan Thoir",
@@ -306,6 +308,7 @@
         "en": "Kalimantan Selatan",
         "ba": "Көньяҡ Калимантан",
         "be": "Паўднёвы Калімантан",
+        "eo": "Suda Kalimantan",
         "es": "Kalimantan Meridional",
         "fr": "Kalimantan-Sud",
         "ga": "Kalimantan Theas",
@@ -353,6 +356,7 @@
     "KU": {
         "en": "Kalimantan Utara",
         "ba": "Төньяҡ Калимантан",
+        "eo": "Norda Kalimantan",
         "es": "Kalimantan del Norte",
         "ga": "Kalimantan Thuaidh",
         "hi": "कालीमंतन उतरा",
@@ -612,6 +616,7 @@
     "PS": {
         "en": "Papua Selatan",
         "ba": "Көньяҡ Папуа",
+        "eo": "Suda Papuo",
         "es": "Papúa del Sur",
         "ga": "Papua Theas",
         "hi": "पापुआ सेलाटन",
@@ -627,6 +632,7 @@
     "PT": {
         "en": "Papua Tengah",
         "ba": "Үҙәк Папуа",
+        "eo": "Centra Papuo",
         "es": "Papúa Central",
         "ga": "Papua Láir",
         "hi": "पापुआ तेंगाह",

@@ -49,6 +49,7 @@
     "EE": {
         "en": "Ennedi-Est",
         "ba": "Эннеди-Эст",
+        "eo": "Orienta Ennedi",
         "he": "אנדי מזרח",
         "hi": "एन्नेडी-स्था",
         "hu": "Ennedi Kelet",
@@ -61,6 +62,7 @@
     "EO": {
         "en": "Ennedi-Ouest",
         "ba": "Эннеди-Уэст",
+        "eo": "Ennedi Okcidenta",
         "ga": "Ennedi-Thiar",
         "he": "אנדי מערב",
         "hi": "एनेडी-ऑएस्ट",
@@ -109,6 +111,7 @@
     "LC": {
         "en": "Lac",
         "ba": "Лак",
+        "eo": "Lago",
         "ga": "Loch",
         "hi": "लैक",
         "km": "ឡាក់",
@@ -119,6 +122,7 @@
     "LO": {
         "en": "Logone-Occidental",
         "ba": "Көнбайыш Логон",
+        "eo": "Okcidenta Logone",
         "hi": "लोगोन ऑक्सीडेंटल",
         "hu": "Nyugat-Logone",
         "km": "ឡូហ្គោន-អុកស៊ីដង់តាល់",
@@ -132,6 +136,7 @@
     "LR": {
         "en": "Logone-Oriental",
         "ba": "Көнсығыш Логон",
+        "eo": "Orienta Logone",
         "ga": "Logone-Oirthearach",
         "hi": "लोगोन-ओरिएंटल",
         "hu": "Kelet-Logone",
@@ -166,6 +171,7 @@
     "ME": {
         "en": "Mayo-Kebbi-Est",
         "ba": "Көнсығыш Майо-Кеби",
+        "eo": "Mayo-Kebbi Orienta",
         "ga": "Maigh Eo-Kebbi-Est",
         "hi": "मेयो-केबी-एस्ट",
         "hu": "Mayo-Kebbi Kelet",
@@ -179,6 +185,7 @@
     "MO": {
         "en": "Mayo-Kebbi-Ouest",
         "ba": "Көнбайыш Майо-Кеби",
+        "eo": "Mayo-Kebbi Okcidenta",
         "ga": "Maigh Eo-Kebbi-Ouest",
         "hi": "मेयो-केबी-ऑएस्ट",
         "hu": "Mayo-Kebbi Nyugat",
@@ -192,6 +199,7 @@
     "ND": {
         "en": "Ville de Ndjamena",
         "ba": "Нджамена ҡалаһы",
+        "eo": "Urbo de Nĝameno",
         "ga": "Cathair Ndjamena",
         "hi": "विले डे नदजामेना",
         "hu": "N'Djamena város",

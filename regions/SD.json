@@ -2,6 +2,7 @@
     "DC": {
         "en": "Central Darfur",
         "ba": "Үҙәк Дарфур",
+        "eo": "Centra Darfur",
         "ga": "Darfur Láir",
         "hi": "सेंट्रल दारफुर",
         "hr": "Centralni Darfur",
@@ -17,6 +18,7 @@
     "DE": {
         "en": "East Darfur",
         "ba": "Көнсығыш Дарфур",
+        "eo": "Orienta Darfur",
         "es": "Darfur Oriental",
         "ga": "Darfur Thoir",
         "hi": "पूर्वी दारफुर",
@@ -33,6 +35,7 @@
     "DN": {
         "en": "North Darfur",
         "ba": "Төньяҡ Дарфур",
+        "eo": "Norda Darfur",
         "ga": "Darfur Thuaidh",
         "hi": "उत्तर दारफुर",
         "hr": "Sjeverni Darfur",
@@ -49,6 +52,7 @@
     "DS": {
         "en": "South Darfur",
         "ba": "Көньяҡ Дарфур",
+        "eo": "Suda Darfur",
         "ga": "Darfur Theas",
         "hi": "दक्षिण दारफुर",
         "hr": "Južni Darfur",
@@ -65,6 +69,7 @@
     "DW": {
         "en": "West Darfur",
         "ba": "Көнбайыш Дарфур",
+        "eo": "Okcidenta Darfur",
         "es": "Darfur Occidental",
         "ga": "Darfur Thiar",
         "hi": "पश्चिम दारफुर",
@@ -94,6 +99,7 @@
     "GK": {
         "en": "West Kordofan",
         "ba": "Көнбайыш Кордофан",
+        "eo": "Okcidenta Kordofan",
         "ga": "Kordofan Thiar",
         "hi": "वेस्ट कोर्डोफन",
         "hr": "Zapadni Kordofan",
@@ -147,6 +153,7 @@
     "KN": {
         "en": "North Kordofan",
         "ba": "Төньяҡ Кордофан",
+        "eo": "Norda Kordofan",
         "ga": "Kordofan Thuaidh",
         "hi": "उत्तर कोर्डोफन",
         "hr": "Sjeverni Kordofan",
@@ -162,6 +169,7 @@
     "KS": {
         "en": "South Kordofan",
         "ba": "Көньяҡ Кордофан",
+        "eo": "Suda Kordofan",
         "ga": "Kordofan Theas",
         "hi": "दक्षिण कोर्डोफन",
         "hr": "Južni Kordofan",
@@ -194,7 +202,7 @@
         "en": "Northern",
         "ba": "Төньяҡ",
         "be": "Паўночная",
-        "el": "Βόρεια",
+        "el": "Βόρεια Περιφέρεια",
         "eo": "Nordo",
         "es": "Septentrional",
         "fr": "Nord",

@@ -2,6 +2,7 @@
     "A": {
         "en": "Anatolikí Makedonía kai Thráki",
         "ba": "Көнсығыш Македония һәм Фракия",
+        "el": "Ανατολική Μακεδονία και Θράκη",
         "eo": "Orienta Makedonio kaj Trakio",
         "es": "Macedonia Oriental y Tracia",
         "hi": "एनाटोलिक माकेडोनिया काई थ्राकी",
@@ -17,6 +18,7 @@
     "B": {
         "en": "Kentrikí Makedonía",
         "ba": "Үҙәк Македония",
+        "el": "Κεντρική Μακεδονία",
         "eo": "Centra Makedonio",
         "es": "Macedonia Central",
         "hi": "केंट्रीकी मकेडोनिया",
@@ -32,6 +34,7 @@
     "C": {
         "en": "Dytikí Makedonía",
         "ba": "Көнбайыш Македония",
+        "el": "Δυτική Μακεδονία",
         "eo": "Okcidenta Makedonio",
         "es": "Macedonia Occidental",
         "hi": "डायटिकी मेकडोनिया",
@@ -47,6 +50,7 @@
     "D": {
         "en": "Ípeiros",
         "ba": "Эпир",
+        "el": "Ήπειρος",
         "eo": "Epiro",
         "ga": "Ipeiros",
         "hi": "इपिरोस",
@@ -61,6 +65,7 @@
     "E": {
         "en": "Thessalía",
         "ba": "Фессалия",
+        "el": "Θεσσαλία",
         "eo": "Tesalio",
         "es": "Tesalia",
         "hi": "थिस्सलिया",
@@ -76,6 +81,7 @@
     "F": {
         "en": "Ionía Nísia",
         "ba": "Иония утрауҙары",
+        "el": "Ιόνιες Νήσοι",
         "eo": "Ioniaj Insuloj",
         "es": "Islas Jónicas",
         "ga": "Ionia Nisia",
@@ -92,6 +98,7 @@
     "G": {
         "en": "Dytikí Elláda",
         "ba": "Көнбайыш Греция",
+        "el": "Δυτική Ελλάδα",
         "eo": "Okcidenta Grekio",
         "es": "Grecia Occidental",
         "hi": "डायटिकी एलाडा",
@@ -107,6 +114,7 @@
     "H": {
         "en": "Stereá Elláda",
         "ba": "Үҙәк Греция",
+        "el": "Στερεά Ελλάδα",
         "eo": "Centra Grekio",
         "es": "Grecia Continental",
         "hi": "स्टेरिया एलाडा",
@@ -122,6 +130,7 @@
     "I": {
         "en": "Attikí",
         "ba": "Аттика",
+        "el": "Αττική",
         "eo": "Atiko",
         "es": "Ática",
         "hi": "अत्तिकी",
@@ -138,6 +147,7 @@
     "J": {
         "en": "Pelopónnisos",
         "ba": "Пелопоннес",
+        "el": "Πελοπόννησος",
         "eo": "Peloponezo",
         "es": "Peloponeso",
         "ga": "Peloponnisos",
@@ -156,6 +166,7 @@
     "K": {
         "en": "Vóreio Aigaío",
         "ba": "Төньяҡ Эгей утрауҙары",
+        "el": "Βόρειο Αιγαίο",
         "eo": "Nordaj Egeaj Insuloj",
         "hi": "वोरेइओ एइगाइओ",
         "hu": "Északi-Égei-szigetek",
@@ -170,6 +181,7 @@
     "L": {
         "en": "Nótio Aigaío",
         "ba": "Көньяҡ Эгей утрауҙары",
+        "el": "Νότιο Αιγαίο",
         "eo": "Sudaj Egeaj Insuloj",
         "es": "Noto Egeo",
         "hi": "नोटियो आइगाइओ",
@@ -185,6 +197,7 @@
     "M": {
         "en": "Kríti",
         "ba": "Крит",
+        "el": "Κρήτη",
         "eo": "Kreto",
         "es": "Creta",
         "ga": "KrítiGeneric",

@@ -4,6 +4,7 @@
         "ba": "Гурия",
         "be": "Гурыя",
         "de": "Gurien",
+        "el": "Γκουρία",
         "hi": "गुरिया",
         "ka": "გურია",
         "km": "ហ្គូរីយ៉ា",
@@ -20,6 +21,7 @@
     "IM": {
         "en": "Imereti",
         "ba": "Имеретия",
+        "el": "Ιμερέτια",
         "es": "Imericia",
         "hi": "इमेरेती",
         "ka": "იმერეთი",
@@ -33,6 +35,7 @@
     "KA": {
         "en": "K'akheti",
         "ba": "Кахетия",
+        "el": "Καχετία",
         "es": "Kajetia",
         "ga": "K'akhetiGeneric",
         "hi": "काखेती",
@@ -46,6 +49,7 @@
     "KK": {
         "en": "Kvemo Kartli",
         "ba": "Квемо-Картли",
+        "el": "Κβέμο Κάρτλι",
         "es": "Región Baja Iberia (Georgia)",
         "ga": "Kvemo KartliGeneric",
         "hi": "क्वेमो कार्तली",
@@ -61,6 +65,7 @@
     "MM": {
         "en": "Mtskheta-Mtianeti",
         "ba": "Мцхета-Мтианети",
+        "el": "Μτσχέτα-Μτιανέτι",
         "hi": "म्टस्खेटा-म्तियाणेती",
         "hu": "Mcheta-Mtianeti",
         "ka": "მცხეთა-მთიანეთი",
@@ -74,6 +79,7 @@
     "RL": {
         "en": "Rach'a-Lechkhumi-Kvemo Svaneti",
         "ba": "Рача-Лечхуми һәм Түбәнге Сванетия",
+        "el": "Ράτσα-Λετσχούμι και Κβέμο Σβανέτι",
         "hi": "राचा-लेचखुमी-क्वेमो स्वनेती",
         "hu": "Racha-Lechkhumi és Kvemo Szvanétia",
         "km": "រ៉ាឆា-លេឆខូមី-កវេម៉ូ ស្វាណេទី",
@@ -86,6 +92,7 @@
     "SJ": {
         "en": "Samtskhe-Javakheti",
         "ba": "Самцхе-Джавахети",
+        "el": "Σάμτσχε-Τζαβαχέτι",
         "ga": "Samatskhe-Jawakheti",
         "hi": "समत्शे-जावखेती",
         "hu": "Szamtshe-Dzsavakheti",
@@ -101,6 +108,7 @@
     "SK": {
         "en": "Shida Kartli",
         "ba": "Шида-Картли",
+        "el": "Σίντα Κάρτλι",
         "hi": "शिदा कार्तली",
         "hu": "Sida-Kartli",
         "ka": "შიდა ქართლი",
@@ -115,6 +123,7 @@
     "SZ": {
         "en": "Samegrelo-Zemo Svaneti",
         "ba": "Самегрело-Земо Сванети",
+        "el": "Μιγγρελία-Άνω Σβανία",
         "es": "Mingrelia-Alta Esvanetia",
         "hi": "सेमग्रेलो-ज़ेमो स्वनेती",
         "hu": "Szamegrelo-Felső-Szvanétia",

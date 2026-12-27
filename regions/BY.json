@@ -3,6 +3,7 @@
         "en": "Bresckaja voblasć",
         "ba": "Брест өлкәһе",
         "be": "Брэсцкая вобласць",
+        "el": "Περιφέρεια Μπρεστ",
         "es": "Óblast de Brest",
         "fr": "Voblast de Brest",
         "ga": "Limistéar an Iora",
@@ -21,6 +22,7 @@
     },
     "HO": {
         "en": "Homieĺskaja voblasć",
+        "el": "Περιφέρεια Χόμελ",
         "es": "Provincia de Homiel",
         "ga": "Guth Homieåkskaja",
         "km": "ហូមៀល",
@@ -31,6 +33,7 @@
     },
     "HR": {
         "en": "Hrodzienskaja voblasć",
+        "el": "Περιφέρεια Χρόντνο",
         "es": "Provincia de Hrodna",
         "ga": "Guth Hrodzienskaja",
         "km": "ហ្រូដណា",
@@ -44,6 +47,7 @@
         "ba": "Могилёв өлкәһе",
         "be": "Магілёўская вобласць",
         "de": "Mahiliou",
+        "el": "Περιφέρεια Μογκιλιόφ",
         "es": "Provincia de Mahiliou",
         "fr": "Voblast de Mahiliow",
         "he": "מחוז מוהילב",
@@ -63,6 +67,8 @@
     },
     "MI": {
         "en": "Minskaja voblasć",
+        "el": "Περιφέρεια Μινσκ",
+        "eo": "Provinco Minsko",
         "es": "Región de Minsk",
         "ga": "Laghdaigh an torann",
         "km": "មីនស្ក៍",
@@ -76,6 +82,7 @@
         "ba": "Витебск өлкәһе",
         "be": "Віцебская вобласць",
         "de": "Brest",
+        "el": "Περιφέρεια Βιτσέμπσκ",
         "es": "Oblast de Vitebsk",
         "fr": "Voblast de Vitebsk",
         "ga": "Viciebskaya Voblasch",

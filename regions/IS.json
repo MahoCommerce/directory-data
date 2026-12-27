@@ -2,6 +2,7 @@
     "AKN": {
         "en": "Akraneskaupstaður",
         "ba": "Акранескаупстадур",
+        "el": "Άκρανες",
         "es": "Distrito electoral del Noroeste",
         "ga": "Bardas Akranes",
         "hi": "अक्रनेस्कऑप्सटोर",
@@ -16,6 +17,7 @@
     "AKU": {
         "en": "Akureyrarbær",
         "ba": "Акюрейрарбайр",
+        "el": "Άκουρεϊρι",
         "es": "Akureyri",
         "ga": "Akureyri",
         "hi": "अकुरैररबाएर",
@@ -190,6 +192,7 @@
     "GRN": {
         "en": "Grindavíkurbær",
         "ba": "Гриндавикурбайр",
+        "el": "Γκρίνταβικ",
         "hi": "ग्रिंडाविकुर्बर",
         "km": "ហ្គ្រីនដាវីគឺបែរ",
         "lo": "ກຣິນດາວິກ",
@@ -266,6 +269,7 @@
     "HUV": {
         "en": "Húnaþing vestra",
         "ba": "Хунатинг-Вестра",
+        "eo": "Okcidenta Húnaþing",
         "es": "Húnaþing Vestra",
         "hi": "हुनाजिंग वेस्ट्रा",
         "km": "ហ៊ូណាធីង វេស្ត្រា",
@@ -394,6 +398,7 @@
     "RGE": {
         "en": "Rangárþing eystra",
         "ba": "Рангауртинг-Эйстра",
+        "eo": "Orienta Rangárþing",
         "ga": "Rangáring eystra",
         "hi": "रंगरेज़िंग आइस्ट्रा",
         "km": "រ៉ាំងហ្កៅធីង អ៊ីស្ត្រា",
@@ -404,6 +409,7 @@
     "RGY": {
         "en": "Rangárþing ytra",
         "ba": "Рангауртинг-Итра",
+        "eo": "Ekstera Rangárþing",
         "hi": "रंगरेज़िंग यत्र",
         "km": "រ៉ាំងហ្កៅធីង អ៊ីត្រា",
         "lo": "ຣັງກາທິງ ອິຕຣາ",

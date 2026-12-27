@@ -10,6 +10,7 @@
     },
     "AL": {
         "en": "Altay, Respublika",
+        "eo": "Altajo, Respubliko",
         "ga": "Poblacht Altai",
         "km": "សាធារណរដ្ឋអាតៃ",
         "lo": "ສາທາລະນະລັດ ອັນໄຕ",
@@ -19,6 +20,7 @@
     },
     "ALT": {
         "en": "Altayskiy kray",
+        "eo": "Provinco Altajo",
         "ga": "Altai Krai",
         "km": "ខេត្តអាតៃ",
         "lo": "ເຂດ ອັນໄຕ",
@@ -28,6 +30,7 @@
     },
     "AMU": {
         "en": "Amurskaya oblast'",
+        "eo": "Amura Provinco",
         "ga": "Oblast Amur",
         "km": "ខេត្តអាមួរ",
         "lo": "ແຂວງ ອາມູ",
@@ -37,6 +40,7 @@
     },
     "ARK": {
         "en": "Arkhangel'skaya oblast'",
+        "eo": "Provinco Arĥianĝelurbo",
         "ga": "Cúige Arkhangelsk",
         "km": "ខេត្តអាខាំងហ្គែល",
         "lo": "ແຂວງ ອາຄັນເກລ",
@@ -60,6 +64,7 @@
         "bg": "Башкортостан, Република",
         "da": "Basjkirien, Republikken",
         "de": "Republik Baschkortostan",
+        "eo": "Baŝkortostan, Respubliko",
         "fi": "Baškortostanin tasavalta",
         "fr": "Bachkirie",
         "ga": "Bashkortostan, Poblacht",
@@ -103,6 +108,7 @@
     },
     "BU": {
         "en": "Buryatiya, Respublika",
+        "eo": "Burjatio, Respubliko",
         "ga": "Poblacht na Buryatiya",
         "km": "សាធារណរដ្ឋប៊ូរីយ៉ាទីយ៉ា",
         "lo": "ສາທາລະນະລັດ ບູເຣຍເຕຍ",
@@ -206,6 +212,7 @@
         "bg": "Република Чувашия",
         "da": "Tjuvasien, Republikken",
         "de": "Republik Tschuwaschien",
+        "eo": "Respubliko Ĉuvaŝio",
         "fi": "Tšuvassian tasavalta",
         "fr": "Tchouvachie",
         "ga": "Poblacht Chuvash",
@@ -302,6 +309,7 @@
         "bg": "Кения",
         "da": "Kamtjatka Kraj",
         "de": "Region Kamtschatka",
+        "eo": "Provinco Kamĉatko",
         "fi": "Kamtšatkan aluepiiri",
         "fr": "Kamtchatka",
         "ga": "Laghdaigh",
@@ -384,6 +392,7 @@
     },
     "KGD": {
         "en": "Kaliningradskaya oblast'",
+        "eo": "Provinco Kaliningrado",
         "ga": "Oblast Kaliningrad",
         "km": "ខេត្តកាលីនីនហ្ក្រាដ",
         "lo": "ແຂວງ ຄາລິນິນກຣາດ",
@@ -439,6 +448,7 @@
     },
     "KL": {
         "en": "Kalmykiya, Respublika",
+        "eo": "Kalmukio, Respubliko",
         "ga": "Poblacht Kalmykia",
         "km": "សាធារណរដ្ឋកាល់មីគីយ៉ា",
         "lo": "ສາທາລະນະລັດ ຄາລມິກເກຍ",
@@ -517,6 +527,7 @@
     },
     "KR": {
         "en": "Kareliya, Respublika",
+        "eo": "Karelio, Respubliko",
         "ga": "Poblacht na Cairéile",
         "km": "សាធារណរដ្ឋការ៉េលីយ៉ា",
         "lo": "ສາທາລະນະລັດ ຄາຣີເລຍ",
@@ -544,6 +555,7 @@
     },
     "LEN": {
         "en": "Leningradskaya oblast'",
+        "eo": "Provinco Leningrado",
         "ga": "Cúige Leningrad",
         "km": "ខេត្តលេនីនហ្ក្រាដ",
         "lo": "ແຂວງ ເລນິນກຣາດ",
@@ -571,6 +583,7 @@
     },
     "ME": {
         "en": "Mariy El, Respublika",
+        "eo": "Marij El, Respubliko",
         "ga": "Mari El, Poblacht",
         "km": "សាធារណរដ្ឋម៉ារី អែល",
         "lo": "ສາທາລະນະລັດ ມາຣີ ເອລ",
@@ -580,6 +593,7 @@
     },
     "MO": {
         "en": "Mordoviya, Respublika",
+        "eo": "Mordvio, Respubliko",
         "ga": "Poblacht na Mordóive",
         "km": "សាធារណរដ្ឋម៉រដូវីយ៉ា",
         "lo": "ສາທາລະນະລັດ ມໍໂດເວຍ",
@@ -589,6 +603,7 @@
     },
     "MOS": {
         "en": "Moskovskaya oblast'",
+        "eo": "Provinco Moskvo",
         "ga": "Réigiún Moscó",
         "km": "ខេត្តម៉ូស្កូ",
         "lo": "ແຂວງ ມົສກູ",
@@ -635,6 +650,7 @@
     },
     "NEN": {
         "en": "Nenetskiy avtonomnyy okrug",
+        "eo": "Aŭtonoma Provinco de Nenec",
         "es": "Distrito Autónomo Nenets",
         "ga": "Okrug Uathrialach Nenets",
         "km": "ស្រុកស្វយ័តណេណិត",
@@ -682,6 +698,7 @@
     },
     "NVS": {
         "en": "Novosibirskaya oblast'",
+        "eo": "Provinco Novosiberio",
         "ga": "Cúige Novosibirsk",
         "km": "ខេត្តណូវ៉ូស៊ីប៊ីរស្ក",
         "lo": "ແຂວງ ໂນໂວຊີບີສ",
@@ -718,6 +735,7 @@
     },
     "PER": {
         "en": "Permskiy kray",
+        "eo": "Regiono Permio",
         "ga": "Perm Krai",
         "km": "ខេត្តពែរម",
         "lo": "ເຂດ ເປີມ",
@@ -773,6 +791,7 @@
     "SA": {
         "en": "Saha, Respublika",
         "ba": "Саха Республикаһы",
+        "eo": "Saĥaio, Respubliko",
         "ga": "Saha, Poblacht",
         "hi": "साहा, रिपब्लिका",
         "hu": "Saha Köztársaság",
@@ -787,6 +806,7 @@
     },
     "SAK": {
         "en": "Sakhalinskaya oblast'",
+        "eo": "Provinco Saĥaleno",
         "ga": "Oblast Sakhalin",
         "km": "ខេត្តសាកាឡីន",
         "lo": "ແຂວງ ຊາຄາລິນ",
@@ -796,6 +816,7 @@
     },
     "SAM": {
         "en": "Samarskaya oblast'",
+        "eo": "Provinco Samaro",
         "ga": "Cúige Samara",
         "km": "ខេត្តសាម៉ារ៉ា",
         "lo": "ແຂວງ ຊາມາຣາ",
@@ -814,6 +835,7 @@
     },
     "SE": {
         "en": "Severnaya Osetiya, Respublika",
+        "eo": "Norda Osetio, Respubliko",
         "ga": "Poblacht na hOiséite Thuaidh",
         "km": "សាធារណរដ្ឋអូសេទីយ៉ាខាងជើង",
         "lo": "ສາທາລະນະລັດ ອອດເຊເຕຍເໜືອ",
@@ -950,6 +972,7 @@
     "TY": {
         "en": "Tyva, Respublika",
         "ba": "Тыва Республикаһы",
+        "eo": "Tyva, Respubliko",
         "hi": "टायवा, रिपब्लिका",
         "hu": "Tuva Köztársaság",
         "km": "សាធារណរដ្ឋទីវ៉ា",
@@ -972,6 +995,7 @@
     },
     "UD": {
         "en": "Udmurtskaya Respublika",
+        "eo": "Respubliko Udmurtio",
         "ga": "Poblacht Udmurt",
         "km": "សាធារណរដ្ឋអ៊ូដមួត",
         "lo": "ສາທາລະນະລັດ ອຸດມູດ",
@@ -990,6 +1014,7 @@
     },
     "VGG": {
         "en": "Volgogradskaya oblast'",
+        "eo": "Provinco Volgurbo",
         "ga": "Oblast Volgograd",
         "km": "ខេត្តវ៉ុលហ្គោហ្ក្រាដ",
         "lo": "ແຂວງ ໂວລໂກກຣາດ",
@@ -999,6 +1024,7 @@
     },
     "VLA": {
         "en": "Vladimirskaya oblast'",
+        "eo": "Provinco Vladimiro",
         "ga": "Cúige Vladimir",
         "km": "ខេត្តវ្លាឌីមៀរ",
         "lo": "ແຂວງ ວລາດິເມຍ",
@@ -1064,6 +1090,7 @@
     },
     "YEV": {
         "en": "Yevreyskaya avtonomnaya oblast'",
+        "eo": "Hebrea Aŭtonoma Provinco",
         "ga": "Oblast Uathrialach Giúdach",
         "km": "ខេត្តស្វយ័តយ៉េវ្រី",
         "lo": "ແຂວງປົກຄອງຕົນເອງຢິວ",

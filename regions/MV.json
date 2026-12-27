@@ -2,6 +2,7 @@
     "00": {
         "en": "South Ari Atoll",
         "ba": "Көньяҡ Ари Атоллы",
+        "eo": "Suda Ari-Atolo",
         "es": "Atolón Ari Sur",
         "ga": "Ari Atoll Theas",
         "hi": "दक्षिण अरी एटोल",
@@ -18,6 +19,7 @@
     "02": {
         "en": "North Ari Atoll",
         "ba": "Төньяҡ Ари Атоллы",
+        "eo": "Norda Ari-Atolo",
         "es": "Atolón Ari Norte",
         "ga": "Ari Atoll Thuaidh",
         "hi": "उत्तर एरी एटोल",
@@ -46,6 +48,7 @@
     "04": {
         "en": "Felidhu Atoll",
         "ba": "Фелиду Атоллы",
+        "eo": "Atolo Felidhu",
         "es": "Atolón de Felidhú",
         "hi": "फेलिधु एटोल",
         "hu": "Felidhu-atoll",
@@ -72,6 +75,7 @@
     "07": {
         "en": "North Thiladhunmathi",
         "ba": "Төньяҡ Тиладхунматхи",
+        "eo": "Norda Thiladhunmathi",
         "es": "Norte de Thiladhunmathi",
         "ga": "Tiladhunmathi Thuaidh",
         "hi": "उत्तर थिलाधुनमथि",
@@ -114,6 +118,7 @@
     "13": {
         "en": "North Maalhosmadulu",
         "ba": "Төньяҡ Маалхосмадулу",
+        "eo": "Norda Maalhosmadulu",
         "es": "Maalhosmadulu del Norte",
         "ga": "Maalhosmadulu Thuaidh",
         "hi": "उत्तर माल्होसमादुलु",
@@ -129,6 +134,7 @@
     "14": {
         "en": "North Nilandhe Atoll",
         "ba": "Төньяҡ Ниландхе Атоллы",
+        "eo": "Norda Nilandhe-Atolo",
         "es": "Atolón de Nilandhe Norte",
         "ga": "Nilandhe Thuaidh Atoll",
         "hi": "उत्तरी निलान्धे एटोल",
@@ -144,6 +150,7 @@
     "17": {
         "en": "South Nilandhe Atoll",
         "ba": "Көньяҡ Ниландхе Атоллы",
+        "eo": "Suda Nilandhe-Atolo",
         "es": "Atolón de Nilandhe del Sur",
         "ga": "Nilandhe Theas Atoll",
         "hi": "दक्षिण नीलान्धे एटोल",
@@ -159,6 +166,7 @@
     "20": {
         "en": "South Maalhosmadulu",
         "ba": "Көньяҡ Маалхосмадулу",
+        "eo": "Suda Maalhosmadulu",
         "es": "Maalhosmadulu del Sur",
         "ga": "Maalhosmadulu Theas",
         "hi": "दक्षिण माल्होसमादुलु",
@@ -174,6 +182,7 @@
     "23": {
         "en": "South Thiladhunmathi",
         "ba": "Көньяҡ Тиладхунматхи",
+        "eo": "Suda Thiladhunmathi",
         "es": "Sur de Thiladhunmathi",
         "ga": "Tiladhunmati Theas",
         "hi": "दक्षिण थिलाधुनमथि",
@@ -189,6 +198,7 @@
     "24": {
         "en": "North Miladhunmadulu",
         "ba": "Төньяҡ Миладхунмадулу",
+        "eo": "Norda Miladhunmadulu",
         "es": "Miladhunmadulu del Norte",
         "ga": "Miladhunmads Thuaidh",
         "hi": "उत्तर मिलाधुनमादुलु",
@@ -204,6 +214,7 @@
     "25": {
         "en": "South Miladhunmadulu",
         "ba": "Көньяҡ Миладхунмадулу",
+        "eo": "Suda Miladhunmadulu",
         "es": "Miladhunmadulu del Sur",
         "ga": "Saud Miladunmatulu",
         "hi": "दक्षिण मिलाधुनमादुलु",
@@ -219,6 +230,7 @@
     "26": {
         "en": "Male Atoll",
         "ba": "Мале Атоллы",
+        "eo": "Atolo Maleo",
         "es": "Atolón Male",
         "ga": "Atoll Fireann",
         "hi": "माले एटोल",
@@ -235,6 +247,7 @@
     "27": {
         "en": "North Huvadhu Atoll",
         "ba": "Төньяҡ Хувадху Атоллы",
+        "eo": "Norda Huvadhu-Atolo",
         "es": "Atolón Huvadhu Norte",
         "ga": "Huatu Thuaidh Atoll",
         "hi": "उत्तर हुवाधु एटोल",
@@ -250,6 +263,7 @@
     "28": {
         "en": "South Huvadhu Atoll",
         "ba": "Көньяҡ Хувадху Атоллы",
+        "eo": "Suda Huvadhu-Atolo",
         "es": "Atolón Huvadhu Sur",
         "ga": "Huatu Theas Atoll",
         "hi": "दक्षिण हुवधू एटोल",
